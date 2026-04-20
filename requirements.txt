@@ -1,0 +1,14 @@
+# Quantum SDK and execution
+qiskit>=1.0.0
+qiskit-aer>=0.14.0
+qiskit-ibm-runtime>=0.22.0
+
+# Numerical computing and classical baseline
+numpy>=1.26.0
+scipy>=1.11.0
+
+# Visualization
+matplotlib>=3.8.0
+
+# Environment
+jupyter>=1.0.0

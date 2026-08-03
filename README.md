@@ -40,7 +40,7 @@ To run the Jupyter notebook on your own machine:
 
 1. Clone the repository:
 
-    git clone https://github.com/yourusername/xxz-quantum-simulation.git
+    git clone https://github.com/Anay2005/Time-Evolution-on-a-Quantum-Computer.git
     cd xxz-quantum-simulation
 
 2. Install the required Python packages:
